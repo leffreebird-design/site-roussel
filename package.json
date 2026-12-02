@@ -1,0 +1,18 @@
+{
+  "name": "site-roussel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site vitrine de Fleurs Roussel, artisan fleuriste à Blois",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "serve": "http-server -c-1 -p 8080"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

@@ -1,0 +1,3 @@
+# Préproduction : ne pas indexer
+User-agent: *
+Disallow: /

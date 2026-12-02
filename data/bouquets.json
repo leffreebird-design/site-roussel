@@ -1,0 +1,188 @@
+{
+  "occasions": [
+    {
+      "id": "anniversaire",
+      "libelle": "Anniversaire"
+    },
+    {
+      "id": "amour",
+      "libelle": "Amour"
+    },
+    {
+      "id": "merci",
+      "libelle": "Merci"
+    },
+    {
+      "id": "plaisir",
+      "libelle": "Pour le plaisir"
+    },
+    {
+      "id": "mariage",
+      "libelle": "Mariage"
+    },
+    {
+      "id": "naissance",
+      "libelle": "Naissance"
+    },
+    {
+      "id": "fete-des-meres",
+      "libelle": "Fête des mères"
+    },
+    {
+      "id": "deuil",
+      "libelle": "Deuil"
+    }
+  ],
+  "bouquets": [
+    {
+      "id": "bouquet-du-marche",
+      "nom": "Bouquet du marché",
+      "prix": 35,
+      "occasions": [
+        "plaisir",
+        "merci"
+      ],
+      "image": "images/bouquets/bouquet-du-marche.svg",
+      "notes": "Renoncules, marguerites et brins de lavande. Change toutes les semaines selon ce que je trouve chez les producteurs.",
+      "description": "",
+      "alt": ""
+    },
+    {
+      "id": "roses-anciennes",
+      "nom": "Roses anciennes",
+      "prix": 45,
+      "occasions": [
+        "amour",
+        "anniversaire"
+      ],
+      "image": "images/bouquets/roses-anciennes.svg",
+      "notes": "Roses parfumées de mon rosiériste de Touraine, en camaïeu framboise. Mme Pottier en prend un tous les vendredis pour sa mère, à la résidence des Tilleuls.",
+      "description": "",
+      "alt": ""
+    },
+    {
+      "id": "champetre",
+      "nom": "Champêtre",
+      "prix": 39,
+      "occasions": [
+        "plaisir"
+      ],
+      "image": "images/bouquets/champetre.svg",
+      "notes": "Fleurs des champs, lavande et feuillages. Esprit bord de Loire.",
+      "description": "",
+      "alt": ""
+    },
+    {
+      "id": "douceur-de-maman",
+      "nom": "Douceur de maman",
+      "prix": 42,
+      "occasions": [
+        "fete-des-meres",
+        "anniversaire"
+      ],
+      "image": "images/bouquets/douceur-de-maman.svg",
+      "notes": "Pour la fête des mères. Livraison offerte (opération de mai 2026). Pivoines roses si la saison le permet, sinon renoncules roses.",
+      "description": "",
+      "alt": ""
+    },
+    {
+      "id": "blanc-pur",
+      "nom": "Blanc pur",
+      "prix": 49,
+      "occasions": [
+        "mariage"
+      ],
+      "image": "images/bouquets/blanc-pur.svg",
+      "notes": "Roses blanches, lisianthus et eucalyptus. Jamais de lys : c'est toxique pour les chats, je le dis toujours aux clients.",
+      "description": "",
+      "alt": ""
+    },
+    {
+      "id": "le-petit-mot",
+      "nom": "Le petit mot",
+      "prix": 22,
+      "occasions": [
+        "merci"
+      ],
+      "image": "images/bouquets/le-petit-mot.svg",
+      "notes": "Petit bouquet rond pour dire merci. Le moins cher de la boutique.",
+      "description": "",
+      "alt": ""
+    },
+    {
+      "id": "soleil-d-automne",
+      "nom": "Soleil d'automne",
+      "prix": 36,
+      "occasions": [
+        "plaisir",
+        "anniversaire"
+      ],
+      "image": "images/bouquets/soleil-d-automne.svg",
+      "notes": "Tournesols, chrysanthèmes orangés, branches de baies. De septembre à novembre seulement.",
+      "description": "",
+      "alt": ""
+    },
+    {
+      "id": "hommage",
+      "nom": "Hommage",
+      "prix": 65,
+      "occasions": [
+        "deuil"
+      ],
+      "image": "images/bouquets/hommage.svg",
+      "notes": "Gerbe pour les obsèques, tons blancs et verts. Je la livre directement au funérarium de Blois.",
+      "description": "",
+      "alt": ""
+    },
+    {
+      "id": "bienvenue-bebe",
+      "nom": "Bienvenue bébé",
+      "prix": 38,
+      "occasions": [
+        "naissance"
+      ],
+      "image": "images/bouquets/bienvenue-bebe.svg",
+      "notes": "Tons pastel, roses et gypsophile. Livraison à la maternité possible, après accord du service.",
+      "description": "",
+      "alt": ""
+    },
+    {
+      "id": "pivoine-poudree",
+      "nom": "Pivoine poudrée",
+      "prix": 48,
+      "occasions": [
+        "anniversaire",
+        "amour"
+      ],
+      "image": "images/bouquets/pivoine-poudree.svg",
+      "notes": "Pivoines roses, eucalyptus, gypsophile. Seulement en mai et en juin.",
+      "description": "",
+      "alt": ""
+    },
+    {
+      "id": "orchidee-blanche",
+      "nom": "Orchidée blanche",
+      "prix": 32,
+      "occasions": [
+        "merci",
+        "plaisir"
+      ],
+      "image": "images/bouquets/orchidee-blanche.svg",
+      "notes": "Orchidée blanche en pot, cache-pot en zinc. Tient des semaines, il suffit de l'arroser une fois par semaine.",
+      "description": "",
+      "alt": ""
+    },
+    {
+      "id": "coup-de-coeur",
+      "nom": "Coup de cœur",
+      "prix": 55,
+      "occasions": [
+        "amour"
+      ],
+      "image": "images/bouquets/coup-de-coeur.svg",
+      "notes": "Grande composition de roses rouges et d'anémones. Mon préféré pour la Saint-Valentin.",
+      "description": "",
+      "alt": ""
+    }
+  ]
+}

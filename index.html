@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil</title>
+  <meta name="description" content="Bienvenue sur le site de Fleurs Roussel.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://preprod.fleurs-roussel.fr/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dist/output.css">
+</head>
+<body class="bg-white text-encre antialiased">
+
+  <header class="bg-creme">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-4 md:px-8">
+      <a href="/" class="flex items-center gap-2">
+        <img src="images/logo-roussel.svg" alt="" class="size-10" width="40" height="40">
+        <h1 class="font-titre text-2xl font-bold text-bordeaux">Fleurs Roussel</h1>
+      </a>
+      <nav aria-label="Menu principal" class="order-last w-full md:order-none md:w-auto">
+        <ul class="flex justify-between gap-6 text-sm font-medium md:justify-start">
+          <li><a href="/bouquets" class="hover:text-framboise focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-framboise">Bouquets</a></li>
+          <li><a href="/ateliers" class="hover:text-framboise focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-framboise">Ateliers</a></li>
+          <li><a href="/livraison" class="hover:text-framboise focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-framboise">Livraison</a></li>
+          <li><a href="/contact" class="hover:text-framboise focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-framboise">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="/bouquets" class="rounded-full bg-framboise px-5 py-2 text-sm font-semibold text-white transition-colors hover:bg-bordeaux focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-framboise">
+        Commander
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="bg-creme">
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 pt-8 pb-16 md:grid-cols-2 md:px-8 md:py-20">
+        <div>
+          <p class="text-xs font-semibold tracking-widest text-sauge uppercase">Artisan fleuriste à Blois depuis 1998</p>
+          <h1 class="mt-4 font-titre text-4xl leading-tight font-bold md:text-5xl lg:text-6xl">
+            Des fleurs de saison, composées à la main
+          </h1>
+          <p class="mt-6 text-lg text-encre/80">
+            Bouquets du marché, roses anciennes et compositions champêtres : chaque semaine,
+            Madame Roussel choisit les plus belles fleurs des producteurs de la région.
+          </p>
+          <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+            <a href="/bouquets" class="rounded-full bg-framboise px-6 py-3 text-center font-semibold text-white transition-colors hover:bg-bordeaux focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-framboise">Voir les bouquets</a>
+          </div>
+        </div>
+        <img src="images/accueil.jpg" class="w-full rounded-3xl">
+      </div>
+    </section>
+
+    <section class="py-16 md:py-24">
+      <div class="mx-auto max-w-6xl px-4 md:px-8">
+        <h1 class="font-titre text-3xl font-bold md:text-4xl">Les bouquets de la semaine</h1>
+        <p class="mt-4 max-w-2xl text-encre/80">
+          Trois compositions renouvelées chaque lundi. Livraison possible le jour même à Blois.
+        </p>
+        <ul class="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="plaisir merci">
+            <img src="images/bouquets/bouquet-du-marche.svg" alt="Bouquet du marché : renoncules orangées, marguerites et lavande" class="aspect-4/3 w-full object-cover" width="480" height="360" loading="lazy">
+            <div class="p-6">
+              <h3 class="font-titre text-xl font-bold">Bouquet du marché</h3>
+              <p class="mt-2 text-sm text-encre/80">Renoncules, marguerites et brins de lavande, composés chaque semaine avec les fleurs des producteurs de la région.</p>
+              <div class="mt-6 flex items-center justify-between">
+                <p class="text-lg font-semibold text-bordeaux">35 €</p>
+                <a href="https://boutique.fleurs-roussel.fr/?bouquet=bouquet-du-marche" class="font-semibold text-framboise underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-framboise">
+                  Commander<span class="sr-only"> le bouquet Bouquet du marché</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="amour anniversaire">
+            <img src="images/bouquets/roses-anciennes.svg" alt="Bouquet de roses anciennes framboise et rose pâle" class="aspect-4/3 w-full object-cover" width="480" height="360" loading="lazy">
+            <div class="p-6">
+              <h3 class="font-titre text-xl font-bold">Roses anciennes</h3>
+              <p class="mt-2 text-sm text-encre/80">Roses parfumées d'un rosiériste de Touraine, en camaïeu de framboise et de rose pâle.</p>
+              <div class="mt-6 flex items-center justify-between">
+                <p class="text-lg font-semibold text-bordeaux">45 €</p>
+                <a href="https://boutique.fleurs-roussel.fr/?bouquet=roses-anciennes" class="font-semibold text-framboise underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-framboise">
+                  Commander<span class="sr-only"> le bouquet Roses anciennes</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="plaisir">
+            <img src="images/bouquets/champetre.svg" alt="Bouquet champêtre de fleurs des champs mauves et de lavande" class="aspect-4/3 w-full object-cover" width="480" height="360" loading="lazy">
+            <div class="p-6">
+              <h3 class="font-titre text-xl font-bold">Champêtre</h3>
+              <p class="mt-2 text-sm text-encre/80">Fleurs des champs, lavande et feuillages, comme une promenade en bord de Loire.</p>
+              <div class="mt-6 flex items-center justify-between">
+                <p class="text-lg font-semibold text-bordeaux">39 €</p>
+                <a href="https://boutique.fleurs-roussel.fr/?bouquet=champetre" class="font-semibold text-framboise underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-framboise">
+                  Commander<span class="sr-only"> le bouquet Champêtre</span>
+                </a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bg-petale py-16 md:py-24">
+      <div class="mx-auto max-w-6xl px-4 md:px-8">
+        <h2 class="text-center font-titre text-3xl font-bold md:text-4xl">Pourquoi choisir Fleurs Roussel ?</h2>
+        <ul class="mt-12 grid gap-10 text-center md:grid-cols-3">
+          <li>
+            <div class="mx-auto flex size-16 items-center justify-center rounded-full bg-white">
+              <img src="images/icone-saison.svg" alt="" class="size-8" width="32" height="32">
+            </div>
+            <h3 class="mt-4 font-titre text-xl font-bold">Des fleurs de saison</h3>
+            <p class="mt-2 text-encre/80">Achetées chez des producteurs du Loir-et-Cher et de Touraine.</p>
+          </li>
+          <li>
+            <div class="mx-auto flex size-16 items-center justify-center rounded-full bg-white">
+              <img src="images/icone-livraison.svg" alt="" class="size-8" width="32" height="32">
+            </div>
+            <h3 class="mt-4 font-titre text-xl font-bold">Livrées le jour même</h3>
+            <p class="mt-2 text-encre/80">Pour toute commande passée avant midi, dans Blois et ses environs. Voir <a href="/livraison" class="font-semibold text-bordeaux underline underline-offset-4 hover:text-framboise focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-framboise">en savoir plus</a>.</p>
+          </li>
+          <li>
+            <div class="mx-auto flex size-16 items-center justify-center rounded-full bg-white">
+              <img src="images/icone-atelier.svg" alt="" class="size-8" width="32" height="32">
+            </div>
+            <h3 class="mt-4 font-titre text-xl font-bold">Composées à la main</h3>
+            <p class="mt-2 text-encre/80">Chaque bouquet est unique et emballé dans du papier recyclé.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bg-sauge text-white">
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 md:grid-cols-2 md:px-8 md:py-24">
+        <img src="images/atelier.svg" alt="Table d'atelier avec fleurs, ciseaux et ruban"
+             class="w-full rounded-3xl md:order-last" width="600" height="420" loading="lazy">
+        <div>
+          <h2 class="font-titre text-3xl font-bold md:text-4xl">Composez votre bouquet en atelier</h2>
+          <p class="mt-4 text-white/90">
+            Un samedi par mois, Madame Roussel partage ses gestes de fleuriste.
+            Vous repartez avec votre composition.
+          </p>
+          <p class="mt-8">Pour réserver une place, <a href="/ateliers" class="font-semibold underline underline-offset-4">cliquez ici</a>.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-encre text-creme">
+    <div class="mx-auto grid max-w-6xl gap-10 px-4 py-12 md:grid-cols-3 md:px-8">
+      <div>
+        <p class="font-titre text-2xl font-bold">Fleurs Roussel</p>
+        <p class="mt-2 text-sm text-creme/80">Artisan fleuriste à Blois depuis 1998.</p>
+      </div>
+      <address class="text-sm leading-relaxed not-italic">
+        <p class="font-semibold">Boutique</p>
+        <p>12 rue du Commerce, 41000 Blois</p>
+        <p>Du mardi au samedi, 9 h 30 à 19 h</p>
+        <p><a href="tel:+33254000000" class="underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-creme">02 54 00 00 00</a></p>
+      </address>
+      <nav aria-label="Liens utiles" class="text-sm">
+        <p class="font-semibold">Liens utiles</p>
+        <ul class="mt-1 space-y-1">
+          <li><a href="/livraison" class="underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-creme">Livraison</a></li>
+          <li><a href="/contact" class="underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-creme">Contact</a></li>
+          <li><a href="/mentions-legales" class="underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-creme">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="border-t border-creme/20 py-4 text-center text-xs text-creme/70">© Fleurs Roussel</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+/*
+  Feuille source de Tailwind CSS (version 4).
+  On ne modifie jamais dist/output.css : il est régénéré à chaque compilation.
+*/
+
+/* 1. Importe Tailwind : le reset (Preflight), le thème par défaut et les classes utilitaires. */
+@import "tailwindcss";
+
+/*
+  2. Le thème de la maquette Fleurs Roussel.
+  Chaque variable crée des classes :
+    --color-framboise  ->  bg-framboise, text-framboise, border-framboise, outline-framboise...
+    --font-titre       ->  font-titre
+  Les valeurs viennent de la fiche maquette (onglet Styles de Figma).
+*/
+@theme {
+  --color-framboise: #B83B5E;   /* couleur principale : boutons, liens */
+  --color-bordeaux: #7A2840;    /* survol des boutons, prix */
+  --color-sauge: #4E6650;       /* bandeau atelier, petits titres */
+  --color-creme: #FBF6F0;       /* fond de l'en-tête, du héros et des cartes */
+  --color-petale: #F6E3E3;      /* fond de la section des atouts */
+  --color-encre: #2B2024;       /* texte courant, pied de page */
+
+  --font-titre: "Playfair Display", Georgia, serif;
+  --font-texte: "Inter", Arial, sans-serif;
+}
+
+/*
+  3. Seul style écrit « à la main » : la police par défaut de la page.
+  @layer base place cette règle avant les classes utilitaires, qui gardent donc la priorité.
+*/
+@layer base {
+  body {
+    font-family: var(--font-texte);
+  }
+}
